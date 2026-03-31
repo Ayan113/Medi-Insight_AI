@@ -2,6 +2,12 @@
 
 MediInsight AI is a full-stack healthcare GenAI application built with React, TypeScript, Node.js, Groq, and a local retrieval pipeline. It combines multimodal imaging support, wellness planning, appointment intake, mental wellness chat, and document question answering into one interview-ready product.
 
+## Live Deployment
+
+- Frontend: https://frontend-black-rho-86.vercel.app
+- Backend: https://backend-gilt-iota-74.vercel.app
+- Backend health check: https://backend-gilt-iota-74.vercel.app/api/test
+
 ![MediInsight AI Home](./Images/Home.png)
 
 ## Project Overview

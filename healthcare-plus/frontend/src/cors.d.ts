@@ -1,4 +1,3 @@
-// src/cors.d.ts
 declare module 'cors' {
     import { RequestHandler } from 'express';
   

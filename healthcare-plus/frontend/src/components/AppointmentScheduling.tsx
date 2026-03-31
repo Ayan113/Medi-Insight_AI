@@ -92,7 +92,6 @@ const AppointmentScheduling: React.FC = () => {
     }
 
     try {
-      // This demo flow intentionally simulates a submission while preserving the existing feature behavior.
       await new Promise((resolve) => setTimeout(resolve, 1000));
       setIsSubmitted(true);
     } catch (error) {
